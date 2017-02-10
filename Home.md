@@ -38,7 +38,7 @@ Use Crazymeeks\Mailer\MailManager in you class
 //instantiate the mailer manager  
 `$mailer = MailManager::initialize();`  
   
-//send email  
+**send email**  
 ``` 
 $mailer->prepare('your.template.email', $data = ['name' => 'John', 'email' => 'johdoe@example.com'], function($mail){  
  	$mail->to('user1@gmail.com')  
